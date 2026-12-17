@@ -1,0 +1,203 @@
+{
+  "demo": true,
+  "active": "3152c7bccfbf0f604f71e2f9",
+  "metrics": {
+    "validation": {
+      "ranking": {
+        "popularity": {
+          "precision_at_10": 0.04810126582278484,
+          "recall_at_10": 0.15931283905967453,
+          "ndcg_at_10": 0.10504754368690218,
+          "mrr_at_10": 0.13992364878440827,
+          "coverage": 0.16666666666666666
+        },
+        "content": {
+          "precision_at_10": 0.18987341772151892,
+          "recall_at_10": 0.6840114526823388,
+          "ndcg_at_10": 0.425265609171509,
+          "mrr_at_10": 0.39933694996986124,
+          "coverage": 1.0
+        },
+        "collaborative": {
+          "precision_at_10": 0.14683544303797458,
+          "recall_at_10": 0.5161844484629294,
+          "ndcg_at_10": 0.33788298834802055,
+          "mrr_at_10": 0.35972975688165554,
+          "coverage": 1.0
+        },
+        "two_tower": {
+          "precision_at_10": 0.160759493670886,
+          "recall_at_10": 0.5663803496081977,
+          "ndcg_at_10": 0.358612169363855,
+          "mrr_at_10": 0.3442736588306207,
+          "coverage": 1.0
+        },
+        "learning_to_rank": {
+          "precision_at_10": 0.19113924050632905,
+          "recall_at_10": 0.6865430982519589,
+          "ndcg_at_10": 0.4139479670806406,
+          "mrr_at_10": 0.36210568615631905,
+          "coverage": 1.0
+        },
+        "hybrid": {
+          "precision_at_10": 0.18987341772151892,
+          "recall_at_10": 0.6833785412899336,
+          "ndcg_at_10": 0.41458928189582184,
+          "mrr_at_10": 0.37470363672895307,
+          "coverage": 1.0
+        }
+      },
+      "classification": {
+        "ctr": {
+          "auc": 0.8237319123097494,
+          "log_loss": 0.2954681141601543,
+          "positives": 239
+        },
+        "conversion": {
+          "auc": 0.8821379230946349,
+          "log_loss": 0.14575726951585924,
+          "positives": 86
+        }
+      },
+      "evaluated_users": 79,
+      "impressions": 1500
+    },
+    "test": {
+      "ranking": {
+        "popularity": {
+          "precision_at_10": 0.06499999999999997,
+          "recall_at_10": 0.1710416666666667,
+          "ndcg_at_10": 0.1210645659137849,
+          "mrr_at_10": 0.17834325396825396,
+          "coverage": 0.16666666666666666
+        },
+        "content": {
+          "precision_at_10": 0.28500000000000003,
+          "recall_at_10": 0.7411458333333332,
+          "ndcg_at_10": 0.5223141359171543,
+          "mrr_at_10": 0.5193501984126985,
+          "coverage": 1.0
+        },
+        "collaborative": {
+          "precision_at_10": 0.22625000000000012,
+          "recall_at_10": 0.5714583333333335,
+          "ndcg_at_10": 0.4487997735981096,
+          "mrr_at_10": 0.5383829365079366,
+          "coverage": 1.0
+        },
+        "two_tower": {
+          "precision_at_10": 0.2425000000000001,
+          "recall_at_10": 0.6248958333333333,
+          "ndcg_at_10": 0.4652350811733533,
+          "mrr_at_10": 0.5172718253968257,
+          "coverage": 1.0
+        },
+        "learning_to_rank": {
+          "precision_at_10": 0.28625000000000006,
+          "recall_at_10": 0.7473958333333333,
+          "ndcg_at_10": 0.531916377433212,
+          "mrr_at_10": 0.5208283730158733,
+          "coverage": 1.0
+        },
+        "hybrid": {
+          "precision_at_10": 0.28375000000000006,
+          "recall_at_10": 0.7381249999999999,
+          "ndcg_at_10": 0.5340843817248889,
+          "mrr_at_10": 0.5351488095238098,
+          "coverage": 1.0
+        }
+      },
+      "classification": {
+        "ctr": {
+          "auc": 0.8749021790316366,
+          "log_loss": 0.26482009249487376,
+          "positives": 355
+        },
+        "conversion": {
+          "auc": 0.9132261362580164,
+          "log_loss": 0.15735748474160552,
+          "positives": 145
+        }
+      },
+      "evaluated_users": 80,
+      "impressions": 2000
+    },
+    "split_counts": {
+      "prefix": 4000,
+      "supervised": 2500,
+      "validation": 1500,
+      "test": 2000
+    },
+    "cutoffs": [
+      "2025-01-01T01:06:40+00:00",
+      "2025-01-01T01:48:20+00:00",
+      "2025-01-01T02:13:20+00:00"
+    ],
+    "ranking_pairs": 1233,
+    "feature_version": "prefix-v1",
+    "catalog_items": 60,
+    "known_users": 80,
+    "promotion_gate": true
+  },
+  "online": {
+    "served": 400,
+    "impressions": 400,
+    "clicks": 296,
+    "conversions": 139,
+    "predicted_ctr": 0.6961127930878006,
+    "ctr": 0.74,
+    "conversion_rate": 0.3475,
+    "requests": 80,
+    "p95_scoring_ms": 1.4843500503047828
+  },
+  "experiments": [
+    {
+      "experiment": "62df0bba920eee969eaddfd5",
+      "arm": "control",
+      "users": 39,
+      "impressions": 195,
+      "clicks": 147,
+      "conversions": 70,
+      "ctr": 0.7538461538461538,
+      "conversion_rate": 0.358974358974359
+    },
+    {
+      "experiment": "62df0bba920eee969eaddfd5",
+      "arm": "treatment",
+      "users": 41,
+      "impressions": 205,
+      "clicks": 149,
+      "conversions": 69,
+      "ctr": 0.7268292682926829,
+      "conversion_rate": 0.33658536585365856
+    }
+  ],
+  "drift": {
+    "reference_ctr": 0.1685,
+    "active_model_observed_ctr": 0.7538461538461538,
+    "absolute_shift": 0.5853461538461538,
+    "alert": true,
+    "minimum_impressions": 100,
+    "note": "Outcome-rate shift proxy, not statistical proof of feature drift",
+    "prediction_psi": 5.758280947653647,
+    "psi_alert": true
+  },
+  "daily": [
+    {
+      "day": "2026-12-17",
+      "requests": 80,
+      "impressions": 400,
+      "clicks": 296,
+      "conversions": 139
+    }
+  ],
+  "catalog_items": 60,
+  "training_events": 10000,
+  "versions": 2,
+  "audit": {
+    "valid": true,
+    "checked": 17,
+    "head": "db286f65d8b77225a8150bb8008eaf5753d251cbce464b9f1a24065aeb49f708"
+  },
+  "synthetic_note": "Simulated behavior and outcomes, not customer data or commercial uplift."
+}
